@@ -1,0 +1,19 @@
+{
+  "name": "medusa-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack ecommerce platform with Next.js 14, Tailwind CSS, MedusaJS v2, and Supabase PostgreSQL",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:storefront\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:storefront": "cd storefront && npm run dev",
+    "build:storefront": "cd storefront && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "backend:migrate": "cd backend/apps/backend && npx medusa db:migrate",
+    "backend:seed": "cd backend/apps/backend && npx medusa seed",
+    "backend:user": "cd backend/apps/backend && npx medusa user --email admin@store.com --password adminpassword"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

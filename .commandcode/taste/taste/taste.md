@@ -1,0 +1,13 @@
+# Taste
+- Briefs work as numbered, self-contained change lists, each item carrying its own rationale ("it's currently X, which shouldn't be the case because Y"); expects every numbered point to be individually addressed in the resulting plan. Confidence: 0.75
+- Supplies authoritative references (social/profile link, delivery price tables, the exact field list of their manual order form) and expects them treated as literal source of truth — mirrored field-for-field in order, not paraphrased. Confidence: 0.7
+- Open to being asked clarifying decisions up front rather than having assumptions silently baked in. Confidence: 0.5
+- Prefers equal-weight catalog presentation — no single product should be positioned as the store's flagship/hero; merchandising shouldn't imply one item is "the main one". Confidence: 0.8
+- Prefers low-ceremony, frictionless flows: no signup/login — a phone number doubling as a lightweight "account" so returning customers don't re-enter generic details. Confidence: 0.7
+- Explicitly wants lean flows: when redesigning, remove steps/fields/mechanics that are no longer needed instead of preserving legacy UI "just in case". Confidence: 0.7
+- Wants product-specific detail (size diagrams, image galleries, variant info) to live inside the per-product modal, keeping the landing page clean and short. Confidence: 0.65
+- Expects mobile-native interaction patterns (swipeable galleries) rather than button-only carousels. Confidence: 0.5
+- Prefers explicit, guided payment mechanics for manual/offline payment (bank transfer / QR + receipt upload with a copyable order reference) over pretending to support integrated gateways. Confidence: 0.55
+- Reads heavy/traditional serif type as "too serif" for a commercial storefront — wants a cleaner, more suitable face (sans body, softer display). Confidence: 0.7
+- Likes a big-image, photo-led hero with playful motion accents (floating/animated UVP text) instead of static text-only banners. Confidence: 0.6
+- Clears blockers himself (e.g. runs the missing `npm i`) and then expects the agent to re-verify the actual on-disk state and update the existing plan in place — not to take the claim at face value, nor carry forward findings that are now stale. Confidence: 0.6
