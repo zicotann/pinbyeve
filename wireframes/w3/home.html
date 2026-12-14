@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>w3 · Home · Pin by Eve</title>
+  <link rel="stylesheet" href="wireframe.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top">PIN BY EVE</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Off-Menu Studio</a>
+      <a href="#">Corporate</a>
+      <a href="#">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn ghost sm btn-help" href="#help-me-pick">Help Me Pick</a>
+      <a class="btn ghost sm btn-wa" href="https://wa.me/60000000000?text=Hi%20Pin%21" target="_blank" rel="noopener">WhatsApp us</a>
+      <button class="btn sm" type="button" data-open-cart aria-controls="cart">Cart (<span data-count>0</span>)</button>
+      <button class="btn sm ghost menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="#top">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Off-Menu Studio</a>
+    <a href="#">Corporate</a>
+    <a href="#">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#help-me-pick">Help Me Pick</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- 1. Hero -->
+  <section class="wf-section">
+    <div class="wrap">
+      <div class="hero">
+        <div class="stack">
+          <p class="eyebrow">ARTISANAL DESSERTS · SETIA ALAM &amp; SUNWAY</p>
+          <h1>Something good, any day.</h1>
+          <p class="muted lead">Desserts made by Evelyn and Bryan because they love eating them: bright acidity, roasted bitterness and crisp crunch against rich creams. Order online for delivery or pickup.</p>
+          <div class="btns">
+            <a class="btn primary" href="#bestsellers">View Menu</a>
+          </div>
+          <div class="trust small muted">
+            <span>★ 4.9 from 300+ orders</span>
+            <span>Order 2 days ahead</span>
+            <span>Delivery &amp; pickup</span>
+          </div>
+        </div>
+        <div class="wf-img tall"><span>[IMG] hero dessert spread: cross-section roulade, choux tower and tart</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Featured strip -->
+  <section class="wf-section-alt" id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">THIS MONTH AT PIN</p>
+          <h2>Seasonal &amp; Monthly Picks</h2>
+          <p class="muted">A short-run seasonal menu, plus the Monthly Pick box.</p>
+        </div>
+        <div class="utility">
+          <button class="btn ghost sm" type="button" data-season-toggle aria-pressed="false">Wireframe: hide seasonal card</button>
+          <span class="small muted">Utility only, not a live site control.</span>
+        </div>
+      </div>
+
+      <div class="featured-strip" data-featured-strip>
+        <article class="featured-card seasonal-card">
+          <div class="wf-img wide"><span>[IMG] Christmas dessert spread photo</span></div>
+          <div class="featured-body">
+            <p class="eyebrow">SEASONAL · CHRISTMAS</p>
+            <h3>Christmas at Pin</h3>
+            <p class="muted">Spiced bakes, gift boxes and a dessert-table centrepiece for the holidays.</p>
+            <a class="btn" href="#">Shop Christmas picks</a>
+          </div>
+        </article>
+
+        <article class="featured-card monthly-card">
+          <div class="wf-img wide"><span>[IMG] December Monthly Pick box photo</span></div>
+          <div class="featured-body">
+            <p class="eyebrow">NEW THIS MONTH</p>
+            <h3>December Monthly Pick Box</h3>
+            <ul class="mini-list">
+              <li>Hojicha Crunch Roulade slice</li>
+              <li>Yuzu Choux Tower</li>
+              <li>Canapé sampler (this month only)</li>
+              <li>Pineapple crumble tart</li>
+            </ul>
+            <p class="small muted">A tasting box of the month's new flavours.</p>
+            <a class="btn" href="#">View Details</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Bestsellers -->
+  <section class="wf-section" id="bestsellers">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">THE MENU</p>
+          <h2>Bestsellers</h2>
+          <p class="muted">The desserts people come back for. Filter by craving or group size in Help Me Pick below.</p>
+        </div>
+        <a class="btn" href="#">Explore Menu</a>
+      </div>
+
+      <div class="grid">
+        <article class="p-card">
+          <div class="wf-img"><span>[IMG] cross-section photo</span><span class="badge">Monthly Pick</span></div>
+          <div class="p-body">
+            <a class="p-name" href="#">Hojicha Crunch Roulade</a>
+            <p class="p-desc small muted">Roasted tea sponge, light cream, toasted rice crunch.</p>
+            <p class="p-layers"><b>Base</b> Hojicha sponge · <b>Cream</b> Milk cream · <b>Crunch</b> Rice crisp</p>
+            <div class="tags"><span class="tag">roasted</span><span class="tag">crunchy</span></div>
+            <div class="p-foot">
+              <span class="p-price">RM 68</span>
+              <div class="p-actions">
+                <a class="tiny" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20order%20the%20Hojicha%20Crunch%20Roulade." target="_blank" rel="noopener">WhatsApp</a>
+                <button class="btn sm primary" type="button" data-add="Hojicha Crunch Roulade" data-price="68">Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card">
+          <div class="wf-img"><span>[IMG] choux tower photo</span></div>
+          <div class="p-body">
+            <a class="p-name" href="#">Yuzu Choux Tower</a>
+            <p class="p-desc small muted">Bright yuzu crémeux in craquelin choux.</p>
+            <p class="p-layers"><b>Base</b> Choux · <b>Cream</b> Yuzu crémeux · <b>Crunch</b> Craquelin</p>
+            <div class="tags"><span class="tag">tangy</span><span class="tag">bite-sized</span></div>
+            <div class="p-foot">
+              <span class="p-price">RM 85</span>
+              <div class="p-actions">
+                <a class="tiny" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20order%20the%20Yuzu%20Choux%20Tower." target="_blank" rel="noopener">WhatsApp</a>
+                <button class="btn sm primary" type="button" data-add="Yuzu Choux Tower" data-price="85">Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card">
+          <div class="wf-img"><span>[IMG] tasting box photo</span><span class="badge">Just because</span></div>
+          <div class="p-body">
+            <a class="p-name" href="#">Tasting Box (6)</a>
+            <p class="p-desc small muted">Six small pieces for “just because”.</p>
+            <p class="p-layers"><b>Base</b> Rotating mix · <b>Cream</b> Six pieces · <b>Crunch</b> Try a few</p>
+            <div class="tags"><span class="tag">try-me</span><span class="tag">for 1–2</span></div>
+            <div class="p-foot">
+              <span class="p-price">RM 38</span>
+              <div class="p-actions">
+                <a class="tiny" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20order%20the%20Tasting%20Box." target="_blank" rel="noopener">WhatsApp</a>
+                <button class="btn sm primary" type="button" data-add="Tasting Box (6)" data-price="38">Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card sold">
+          <div class="wf-img"><span>[IMG] cheesecake cross-section</span><span class="badge dark">Sold out</span></div>
+          <div class="p-body">
+            <a class="p-name" href="#">Burnt Basque Cheesecake</a>
+            <p class="p-desc small muted">Caramelised top, molten centre.</p>
+            <p class="p-layers"><b>Base</b> Biscuit · <b>Cream</b> Cheese custard · <b>Crunch</b> Burnt top</p>
+            <div class="tags"><span class="tag">creamy</span></div>
+            <div class="p-foot">
+              <span class="p-price">RM 72</span>
+              <div class="p-actions">
+                <button class="btn sm" type="button" disabled>Sold out</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="info-line small muted">All desserts contain dairy and gluten unless stated. Full ingredients and dietary notes on each product page. Order at least 2 days ahead.</p>
+    </div>
+  </section>
+
+  <!-- Extra band: Help Me Pick -->
+  <section class="wf-section-alt" id="help-me-pick">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">DESSERT CONCIERGE</p>
+          <h2>Help Me Pick</h2>
+          <p class="muted">Tell us the vibe and group size, and we'll narrow the menu.</p>
+        </div>
+      </div>
+
+      <div class="picker">
+        <div class="picker-controls">
+          <div class="field">
+            <label>What are you craving?</label>
+            <div class="chips">
+              <button class="chip on" type="button" data-vibe="all">Any</button>
+              <button class="chip" type="button" data-vibe="crunchy">Crunchy</button>
+              <button class="chip" type="button" data-vibe="creamy">Creamy</button>
+              <button class="chip" type="button" data-vibe="tangy">Tangy</button>
+              <button class="chip" type="button" data-vibe="roasted">Roasted</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="serves">How many people?</label>
+            <select class="input" id="serves" data-serves>
+              <option value="all">Any size</option>
+              <option value="1-2">1–2</option>
+              <option value="4-8">4–8</option>
+              <option value="10+">10+</option>
+            </select>
+          </div>
+          <button class="btn primary" type="button" data-pick>Show my match</button>
+          <p class="small muted">We'll suggest one dessert and a backup. No account needed.</p>
+        </div>
+
+        <div class="picker-result" data-pick-result>
+          <p class="small muted">Pick a vibe and group size, then show your match.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Reviews -->
+  <section class="wf-section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">REAL ORDERS</p>
+          <h2>What people say</h2>
+          <p class="muted">Customer reactions from real tables and offices.</p>
+        </div>
+        <a class="btn ghost sm" href="#">More on Instagram</a>
+      </div>
+
+      <div class="grid g3">
+        <div class="card review">
+          <span class="stars">★★★★★</span>
+          <p>“Ordered for myself on a Tuesday. Zero regrets.”</p>
+          <div class="who"><span class="avatar"></span><span class="small"><b>Aisyah</b><br><span class="muted">Self-treat</span></span></div>
+        </div>
+        <div class="card review">
+          <span class="stars">★★★★★</span>
+          <p>“The office finished the choux tower in 10 minutes.”</p>
+          <div class="who"><span class="avatar"></span><span class="small"><b>Daniel</b><br><span class="muted">HR lead, [company]</span></span></div>
+        </div>
+        <div class="card review">
+          <span class="stars">★★★★★</span>
+          <p>“Every texture actually does something.”</p>
+          <div class="who"><span class="avatar"></span><span class="small"><b>Mei Lin</b><br><span class="muted">Birthday order</span></span></div>
+        </div>
+      </div>
+
+      <div class="grid g3 photo-grid">
+        <div class="wf-img sq"><span>[IMG] customer table photo</span></div>
+        <div class="wf-img sq"><span>[IMG] office spread photo</span></div>
+        <div class="wf-img sq"><span>[IMG] birthday table photo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. How Ordering Works -->
+  <section class="wf-section-alt" id="ordering">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">ORDERING</p>
+          <h2>How ordering works</h2>
+          <p class="muted">Delivery, lead time and pickup in three steps.</p>
+        </div>
+        <a class="btn ghost sm" href="#faq">Read delivery FAQ</a>
+      </div>
+
+      <div class="order-steps">
+        <div class="order-step">
+          <span class="step-num">1</span>
+          <h3>Check your area</h3>
+          <p class="muted">We deliver around Setia Alam and Sunway. Delivery fee is confirmed on WhatsApp.</p>
+        </div>
+        <div class="order-step">
+          <span class="step-num">2</span>
+          <h3>Order 2 days ahead</h3>
+          <p class="muted">Most desserts need at least 2 days' notice. Monthly Picks and larger orders may need more.</p>
+        </div>
+        <div class="order-step">
+          <span class="step-num">3</span>
+          <h3>Pickup or delivery</h3>
+          <p class="muted">Choose delivery or pickup in Setia Alam / Sunway in the cart, then send your order on WhatsApp.</p>
+        </div>
+      </div>
+
+      <p class="info-line small muted">No payment or account on the site. We confirm availability, delivery fee and payment on WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- 6. Custom, Bulk & Corporate Orders -->
+  <section class="wf-section" id="custom">
+    <div class="wrap">
+      <div class="split start">
+        <div class="stack">
+          <p class="eyebrow">OFF-MENU STUDIO</p>
+          <h2>Custom, bulk &amp; corporate orders</h2>
+          <p class="muted">Need a dessert table, a branded gift box, or a flavour that isn't on the menu? Tell us the occasion, budget and any references. We'll come back with a plan.</p>
+          <ul class="check-list">
+            <li>Dessert tables and canapés for events</li>
+            <li>Bulk boxes and client gifting</li>
+            <li>Custom flavours and dietary needs</li>
+          </ul>
+          <p class="small muted">This enquiry is separate from the standard cart. No payment is taken here.</p>
+        </div>
+
+        <form class="enquiry-form" data-enquiry>
+          <h3>Have an Off-Menu Vision?</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="occasion">Occasion</label>
+              <input class="input" id="occasion" name="occasion" placeholder="Wedding, office party, gifting...">
+            </div>
+            <div class="field">
+              <label for="budget">Budget</label>
+              <input class="input" id="budget" name="budget" placeholder="RM ...">
+            </div>
+            <div class="field full">
+              <label for="references">References</label>
+              <input class="input" id="references" name="references" placeholder="Link or file name">
+            </div>
+            <div class="field full">
+              <label for="idea">Tell us the idea</label>
+              <textarea class="input area" id="idea" name="idea" placeholder="Flavours, colours, group size, dietary needs..."></textarea>
+            </div>
+          </div>
+          <button class="btn primary block" type="submit">Send enquiry on WhatsApp</button>
+          <p class="form-note">Opens WhatsApp with your enquiry. We'll reply with options and a quote.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extra band: Canapés & dessert tables -->
+  <section class="wf-section-alt" id="canapes">
+    <div class="wrap">
+      <div class="split">
+        <div class="wf-img wide"><span>[IMG] dessert table setup: mini choux, roulade slices, tarts, pineapple crumble</span></div>
+        <div class="stack">
+          <p class="eyebrow">EVENTS &amp; CORPORATE</p>
+          <h2>Canapés, presented as a dessert table</h2>
+          <p class="muted">Mini choux, roulade slices, tarts and pineapple crumble, styled as a dessert table for events and offices. Enquiry only; no prices listed.</p>
+          <div class="tags">
+            <span class="tag">mini choux</span>
+            <span class="tag">roulade slices</span>
+            <span class="tag">tarts</span>
+            <span class="tag">pineapple crumble</span>
+          </div>
+          <a class="btn primary" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20find%20out%20more%20about%20canap%C3%A9s%20and%20dessert%20tables." target="_blank" rel="noopener">Message us to find out more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extra band: Collaborations -->
+  <section class="wf-section" id="collaborations">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">PAST WORK</p>
+          <h2>Collaborations</h2>
+          <p class="muted">Corporate and brand work we've made before.</p>
+        </div>
+        <a class="btn ghost sm" href="#">See the studio</a>
+      </div>
+
+      <div class="collab-grid">
+        <div class="collab">
+          <div class="wf-img sq"><span>[IMG] brand collaboration photo</span></div>
+          <h3>[Brand name]</h3>
+          <p class="small muted">Custom dessert boxes for a product launch.</p>
+        </div>
+        <div class="collab">
+          <div class="wf-img sq"><span>[IMG] corporate event photo</span></div>
+          <h3>[Brand name]</h3>
+          <p class="small muted">A dessert table for a company anniversary.</p>
+        </div>
+        <div class="collab">
+          <div class="wf-img sq"><span>[IMG] gifting photo</span></div>
+          <h3>[Brand name]</h3>
+          <p class="small muted">Client gifting boxes with a custom flavour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Extra band: Free dessert -->
+  <section class="wf-section-alt" id="free-dessert">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <p class="eyebrow">FOR COMPANIES</p>
+          <h3>Free dessert for your office</h3>
+          <p class="muted">We'll send a complimentary tasting for your team. Message us for details.</p>
+        </div>
+        <a class="btn primary" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20know%20more%20about%20the%20free%20dessert%20for%20our%20office." target="_blank" rel="noopener">Message us to find out more</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Founders' Story -->
+  <section class="wf-section" id="founders">
+    <div class="wrap">
+      <div class="split">
+        <div class="wf-img wide"><span>[IMG] Evelyn &amp; Bryan in the kitchen</span></div>
+        <div class="stack">
+          <p class="eyebrow">OUR KITCHEN</p>
+          <h2>Made by Evelyn &amp; Bryan</h2>
+          <p class="muted">Pin is a husband-and-wife micro-bakery in Setia Alam and Sunway. Every flavour and texture is there on purpose: bright acidity, roasted bitterness, crisp crunch against rich creams. We make the desserts we want to eat, then find the format that makes them easy to share.</p>
+          <p class="muted">No physical store. Just a small kitchen, a rotating menu and a lot of testing.</p>
+          <a class="btn" href="#">Read our story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Newsletter / WhatsApp sign-up -->
+  <section class="wf-section-alt" id="newsletter">
+    <div class="wrap">
+      <div class="newsletter">
+        <div class="stack">
+          <p class="eyebrow">STAY IN THE LOOP</p>
+          <h2>Monthly Picks, first</h2>
+          <p class="muted">Get the new Monthly Pick, seasonal drops and pre-order dates on WhatsApp. No spam.</p>
+        </div>
+        <form class="signup" data-signup>
+          <div class="form-grid">
+            <div class="field">
+              <label for="signup-name">Name</label>
+              <input class="input" id="signup-name" name="name" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="signup-phone">WhatsApp number</label>
+              <input class="input" id="signup-phone" name="phone" placeholder="+60...">
+            </div>
+          </div>
+          <button class="btn primary block" type="submit">Join the WhatsApp list</button>
+          <p class="form-note">Or <a href="#">email us</a> if you prefer. We'll only message about new drops.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="wf-section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">GOOD TO KNOW</p>
+          <h2>FAQ</h2>
+          <p class="muted">Ordering, delivery and other questions.</p>
+        </div>
+        <a class="btn ghost sm" href="#faq">See all FAQ</a>
+      </div>
+
+      <div class="acc">
+        <details open>
+          <summary>How do I order?</summary>
+          <p>Add desserts to the cart, choose delivery or pickup, then send the order on WhatsApp. We confirm availability and payment there.</p>
+        </details>
+        <details>
+          <summary>Where do you deliver?</summary>
+          <p>Setia Alam and Sunway. Delivery fee is confirmed on WhatsApp based on your address.</p>
+        </details>
+        <details>
+          <summary>How much lead time do you need?</summary>
+          <p>At least 2 days for most items. Larger orders and dessert tables may need more.</p>
+        </details>
+        <details>
+          <summary>Can I pick up?</summary>
+          <p>Yes. Pickup is available in Setia Alam and Sunway. Choose pickup in the cart and we'll confirm the time.</p>
+        </details>
+        <details>
+          <summary>Do you cater for dietary needs?</summary>
+          <p>Tell us in the enquiry form or on WhatsApp. We'll confirm ingredients and what can be adapted. Our kitchen handles dairy, gluten, eggs and nuts.</p>
+        </details>
+        <details>
+          <summary>Can I order canapés or a dessert table?</summary>
+          <p>Yes, by enquiry only. Message us with your date, guest count and budget. No prices are listed on the site.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 10. Footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="stack">
+        <span class="logo">PIN BY EVE</span>
+        <p class="small muted">Artisanal desserts by Evelyn &amp; Bryan. Setia Alam &amp; Sunway. Online only, no walk-in store.</p>
+        <a class="btn sm primary" href="#bestsellers">Start an order</a>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Monthly Picks</a></li>
+          <li><a href="#help-me-pick">Help Me Pick</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#">Custom orders</a></li>
+          <li><a href="#">Dessert tables</a></li>
+          <li><a href="#">Corporate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#faq">FAQ &amp; Delivery</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base small muted">
+      <span>© Pin by Eve</span>
+      <span>Order 2 days ahead · Delivery: Setia Alam, Sunway</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-bg" data-close-cart></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 id="cart-title">Your order (<span data-count>0</span>)</h2>
+    <button class="btn sm ghost" type="button" data-close-cart aria-label="Close cart">✕</button>
+  </div>
+  <div class="drawer-body" data-lines></div>
+  <div class="drawer-foot">
+    <div class="form-grid">
+      <div class="field">
+        <label for="order-date">Date</label>
+        <input class="input" type="date" id="order-date" name="date">
+      </div>
+      <div class="field">
+        <label for="order-fulfil">Pickup / delivery</label>
+        <select class="input" id="order-fulfil" name="fulfil">
+          <option>Delivery</option>
+          <option>Pickup: Setia Alam</option>
+          <option>Pickup: Sunway</option>
+        </select>
+      </div>
+    </div>
+    <div class="sum"><span class="muted">Subtotal</span><b data-subtotal>RM 0</b></div>
+    <p class="small muted">Delivery fee and payment are confirmed on WhatsApp. Order at least 2 days ahead. No payment or account on this site.</p>
+    <a class="btn primary block" data-wa href="#" target="_blank" rel="noopener">Send order on WhatsApp</a>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+  // Mobile navigation
+  const header = $('.site-header');
+  const navToggle = $('[data-nav-toggle]');
+  if (header && navToggle) {
+    navToggle.addEventListener('click', () => {
+      const open = header.classList.toggle('nav-open');
+      navToggle.setAttribute('aria-expanded', String(open));
+    });
+  }
+
+  // Wireframe-only seasonal card utility
+  const strip = $('[data-featured-strip]');
+  const seasonal = $('.seasonal-card');
+  const seasonToggle = $('[data-season-toggle]');
+  if (strip && seasonal && seasonToggle) {
+    seasonToggle.addEventListener('click', () => {
+      const willHide = !seasonal.hasAttribute('hidden');
+      if (willHide) {
+        seasonal.setAttribute('hidden', '');
+        strip.classList.add('no-season');
+        seasonToggle.textContent = 'Wireframe: show seasonal card';
+        seasonToggle.setAttribute('aria-pressed', 'true');
+      } else {
+        seasonal.removeAttribute('hidden');
+        strip.classList.remove('no-season');
+        seasonToggle.textContent = 'Wireframe: hide seasonal card';
+        seasonToggle.setAttribute('aria-pressed', 'false');
+      }
+    });
+  }
+
+  // Help Me Pick
+  const vibeChips = $$('[data-vibe]');
+  const servesSelect = $('[data-serves]');
+  const pickButton = $('[data-pick]');
+  const pickResult = $('[data-pick-result]');
+  let vibe = 'all';
+
+  vibeChips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      vibeChips.forEach((item) => item.classList.remove('on'));
+      chip.classList.add('on');
+      vibe = chip.dataset.vibe;
+    });
+  });
+
+  const picks = [
+    { vibe: 'crunchy', serves: '4-8', name: 'Hojicha Crunch Roulade', price: 68, desc: 'Roasted tea sponge, milk cream and toasted rice crunch. Serves 4–8.', img: 'roulade cross-section' },
+    { vibe: 'tangy', serves: '10+', name: 'Yuzu Choux Tower', price: 85, desc: 'Bright yuzu crémeux in craquelin choux. A bite-sized tower for a crowd.', img: 'choux tower' },
+    { vibe: 'creamy', serves: '1-2', name: 'Pandan Gula Melaka Slice', price: 18, desc: 'Silky pandan cream and smoky palm sugar. A small, low-commitment slice.', img: 'pandan slice' },
+    { vibe: 'roasted', serves: '4-8', name: 'Dark Choc Sea Salt Roulade', price: 70, desc: 'Bitter chocolate, ganache and salted praline crunch.', img: 'dark chocolate roulade' },
+    { vibe: 'all', serves: '1-2', name: 'Tasting Box (6)', price: 38, desc: 'Six small pieces from the current menu. The easiest way to try a few.', img: 'tasting box' }
+  ];
+
+  if (pickButton && servesSelect && pickResult) {
+    pickButton.addEventListener('click', () => {
+      const size = servesSelect.value;
+      const match = picks.find((item) => item.vibe === vibe && item.serves === size)
+        || picks.find((item) => item.vibe === vibe)
+        || picks.find((item) => item.serves === size)
+        || picks[0];
+
+      pickResult.innerHTML = `
+        <div class="quiz-result">
+          <div class="wf-img sq"><span>[IMG] ${match.img}</span></div>
+          <div class="grow">
+            <p class="eyebrow">YOUR MATCH</p>
+            <h3>${match.name}</h3>
+            <p class="small muted">${match.desc}</p>
+            <p class="small muted">Group size: ${size === 'all' ? 'any' : size} · RM ${match.price}</p>
+          </div>
+          <div class="btns">
+            <a class="btn sm" href="#">Details</a>
+            <button class="btn sm primary" type="button" data-add="${match.name}" data-price="${match.price}">Add</button>
+          </div>
+        </div>`;
+      bindAdd(pickResult);
+    });
+  }
+
+  // Cart
+  const cart = [];
+  const money = (value) => 'RM ' + value;
+  const lines = $('[data-lines]');
+  const subtotal = $('[data-subtotal]');
+  const countEls = $$('[data-count]');
+  const waLink = $('[data-wa]');
+  const drawer = $('#cart');
+
+  const openCart = () => {
+    document.body.classList.add('cart-open');
+    if (drawer) drawer.setAttribute('aria-hidden', 'false');
+  };
+  const closeCart = () => {
+    document.body.classList.remove('cart-open');
+    if (drawer) drawer.setAttribute('aria-hidden', 'true');
+  };
+
+  $$('[data-open-cart]').forEach((button) => button.addEventListener('click', openCart));
+  $$('[data-close-cart]').forEach((button) => button.addEventListener('click', closeCart));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeCart();
+  });
+
+  function bindAdd(scope = document) {
+    $$('[data-add]', scope).forEach((button) => {
+      if (button.dataset.bound) return;
+      button.dataset.bound = '1';
+      button.addEventListener('click', () => {
+        const name = button.dataset.add;
+        const price = Number(button.dataset.price || 0);
+        const existing = cart.find((item) => item.name === name);
+        if (existing) existing.qty += 1;
+        else cart.push({ name, price, qty: 1 });
+        render();
+        openCart();
+      });
+    });
+  }
+
+  function render() {
+    const count = cart.reduce((total, item) => total + item.qty, 0);
+    countEls.forEach((element) => { element.textContent = count; });
+
+    if (!lines) return;
+
+    if (!cart.length) {
+      lines.innerHTML = '<div class="empty"><p class="muted">Your cart is empty.</p><p class="small muted">Add a dessert, or use Help Me Pick.</p></div>';
+    } else {
+      lines.innerHTML = cart.map((item, index) => `
+        <div class="line-item">
+          <div class="wf-img sq"><span>[IMG]</span></div>
+          <div>
+            <p class="p-name">${item.name}</p>
+            <p class="small muted">${money(item.price)} each</p>
+            <div class="qty">
+              <button type="button" data-dec="${index}" aria-label="Decrease quantity">−</button>
+              <span>${item.qty}</span>
+              <button type="button" data-inc="${index}" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="remove" type="button" data-remove="${index}">Remove</button>
+          </div>
+          <b>${money(item.price * item.qty)}</b>
+        </div>`).join('');
+
+      $$('[data-inc]', lines).forEach((button) => {
+        button.addEventListener('click', () => {
+          cart[Number(button.dataset.inc)].qty += 1;
+          render();
+        });
+      });
+
+      $$('[data-dec]', lines).forEach((button) => {
+        button.addEventListener('click', () => {
+          const index = Number(button.dataset.dec);
+          cart[index].qty -= 1;
+          if (cart[index].qty < 1) cart.splice(index, 1);
+          render();
+        });
+      });
+
+      $$('[data-remove]', lines).forEach((button) => {
+        button.addEventListener('click', () => {
+          cart.splice(Number(button.dataset.remove), 1);
+          render();
+        });
+      });
+    }
+
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    if (subtotal) subtotal.textContent = money(total);
+
+    const date = $('[name=date]')?.value || '';
+    const fulfil = $('[name=fulfil]')?.value || '';
+    const orderLines = cart.map((item) => `• ${item.name} x${item.qty} — ${money(item.price * item.qty)}`).join('\n');
+    const text = cart.length
+      ? `Hi Pin! I'd like to order:\n${orderLines}\nSubtotal: ${money(total)}${date ? `\nDate: ${date}` : ''}${fulfil ? `\nFulfilment: ${fulfil}` : ''}\nWEB-${Date.now().toString().slice(-6)}`
+      : 'Hi Pin! I have a question about your desserts.';
+
+    if (waLink) waLink.href = `https://wa.me/60000000000?text=${encodeURIComponent(text)}`;
+  }
+
+  bindAdd();
+  render();
+
+  $('[name=date]')?.addEventListener('change', render);
+  $('[name=fulfil]')?.addEventListener('change', render);
+
+  // Off-menu enquiry: separate from the standard cart
+  $('[data-enquiry]')?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const value = (name) => form.elements[name]?.value || '';
+    const text = [
+      "Hi Pin! I'd like to enquire about an off-menu order.",
+      `Occasion: ${value('occasion')}`,
+      `Budget: ${value('budget')}`,
+      `References: ${value('references')}`,
+      `Idea: ${value('idea')}`,
+      `WEB-${Date.now().toString().slice(-6)}`
+    ].join('\n');
+    window.open(`https://wa.me/60000000000?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  });
+
+  // WhatsApp list sign-up
+  $('[data-signup]')?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const name = form.elements['name']?.value || '';
+    const phone = form.elements['phone']?.value || '';
+    const text = `Hi Pin! Please add me to the Monthly Picks WhatsApp list.\nName: ${name}\nWhatsApp: ${phone}`;
+    window.open(`https://wa.me/60000000000?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>
