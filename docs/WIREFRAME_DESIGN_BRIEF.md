@@ -86,3 +86,4 @@ Add a row before starting a new set. Check it against every row: new concept, an
 | Set | Concept | L1 | L2 | L3 | L4 | L5 | L6 | L7 | L8 | L9 |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | w1 | Craving-led | top bar | craving close-up | card grid (on Home) | inline step flow | full page | right sidebar drawer | in Off-Menu Studio | craving-first | mixed through pages |
+| w2 | Occasion-led | sticky bottom tab bar | social-proof wall | grouped by occasion | modal quiz | quick-view modal | bottom sheet | its own page | occasion-first | dedicated section |

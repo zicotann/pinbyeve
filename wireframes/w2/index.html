@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>w2 · Sitemap &amp; viewport switch</title><link rel="stylesheet" href="wireframe.css"></head><body>
+<div class="topbar"><div class="wrap"><a class="logo" href="index.html">PIN BY EVE · W2</a><p class="top-meta">Occasion-led wireframe set</p><div class="top-actions"><span class="small muted">Sitemap + viewport switch</span></div></div></div>
+
+<section class="index-hero"><div class="wrap stack">
+<p class="eyebrow">WIREFRAME SET</p>
+<h1>w2 · Occasion-led</h1>
+<p class="muted lead">Visitors arrive knowing the occasion. The site leads with group size, gifting and events, and every path starts from what the table needs. See README.md for lever choices and open-item answers.</p>
+<div class="sitemap-grid">
+<a class="card" href="home.html"><h3>Home →</h3><p class="small muted">Proof-wall hero → Shop by occasion → Monthly Picks → Just because → Real tables → Help Me Pick → Free dessert → Our kitchen</p></a>
+<a class="card" href="menu.html"><h3>Menu →</h3><p class="small muted">Occasion groups (Monthly Picks, Just because, Birthdays, Office, Weddings, Gifting) + vibe and group-size filters + quick view</p></a>
+<a class="card" href="product.html"><h3>Product detail →</h3><p class="small muted">Direct-link fallback for quick view: gallery, layers, size, add / WhatsApp, dietary, lead time, pairs well</p></a>
+<a class="card" href="off-menu.html"><h3>Off-Menu Studio →</h3><p class="small muted">Have an Off-Menu Vision? enquiry (occasion, budget, references) → Dessert tables &amp; canapés (enquiry only) → Corporate link</p></a>
+<a class="card" href="corporate.html"><h3>Corporate →</h3><p class="small muted">L7 own page: past collaborations, dessert tables, gifting at scale, Monthly Picks drop, Free dessert banner</p></a>
+<a class="card" href="about.html"><h3>Our Kitchen →</h3><p class="small muted">Evelyn &amp; Bryan, kitchen philosophy, story and personal touch</p></a>
+<a class="card" href="faq.html"><h3>FAQ →</h3><p class="small muted">Ordering, delivery, dietary &amp; others, plus a WhatsApp CTA</p></a>
+<a class="card" href="home.html"><h3>Cart (bottom sheet) →</h3><p class="small muted">Opens from the Order tab or any Add button. No payment, account or login UI.</p></a>
+<a class="card" href="README.md"><h3>README →</h3><p class="small muted">Concept, lever table, checklist and open-item answers</p></a>
+</div>
+
+<div class="preview-tools" id="preview-tools">
+<strong class="small">Preview:</strong>
+<button class="btn sm" data-vp="375">Mobile 375</button>
+<button class="btn sm ghost" data-vp="1280">Desktop 1280</button>
+<a class="btn sm ghost" id="preview-open" href="home.html" target="_blank" rel="noopener">Open in new tab</a>
+<span class="small muted" id="preview-label">375 px</span>
+</div>
+<div class="preview-wrap"><iframe class="preview-frame" id="preview" src="home.html" title="Wireframe preview" style="width:375px"></iframe></div>
+<p class="small muted" style="margin-top:12px">The preview is the Home page. Use the sitemap links above to open every page. The viewport switch resizes the frame, not the whole browser window.</p>
+</div></section>
+
+<script>
+  document.querySelectorAll('[data-vp]').forEach(btn => btn.addEventListener('click', () => {
+    const w = btn.dataset.vp;
+    document.getElementById('preview').style.width = w + 'px';
+    document.getElementById('preview-label').textContent = w + ' px';
+    document.querySelectorAll('[data-vp]').forEach(b => b.classList.toggle('ghost', b !== btn));
+  }));
+  const frame = document.getElementById('preview');
+  const open = document.getElementById('preview-open');
+  frame.addEventListener('load', () => { try { open.href = frame.contentWindow.location.href; } catch (e) {} });
+</script>
+</body></html>

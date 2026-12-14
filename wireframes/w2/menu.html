@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>w2 · Menu · Occasion-led</title><link rel="stylesheet" href="wireframe.css"></head><body>
+<div class="topbar"><div class="wrap">
+<a class="logo" href="home.html">PIN BY EVE</a>
+<p class="top-meta">Occasion desserts · Setia Alam &amp; Sunway</p>
+<div class="top-actions"><button class="btn ghost sm" data-open-quiz>Help Me Pick</button><a class="btn sm btn-wa" href="https://wa.me/60000000000?text=Hi%20Pin%21" target="_blank" rel="noopener">WhatsApp us</a></div>
+</div></div>
+
+<nav class="tabbar" aria-label="Primary"><div class="tabbar-inner">
+<a class="tab" href="home.html"><span>Home</span></a>
+<a class="tab on" href="menu.html"><span>Menu</span></a>
+<a class="tab" href="off-menu.html"><span>Studio</span></a>
+<a class="tab" href="about.html"><span>Kitchen</span></a>
+<a class="tab" href="faq.html"><span>FAQ</span></a>
+<button class="tab" data-open-cart><span>Order (<span data-count>0</span>)</span></button>
+</div></nav>
+
+<main>
+<section class="wf-section" data-note="L3 menu layout = grouped by occasion. Each group states the group size and format before the products."><div class="wrap"><div class="stack">
+<p class="eyebrow">THE MENU</p>
+<h1>Pick by occasion.</h1>
+<p class="muted lead">Start with the table, then narrow by vibe and group size. Every card shows flavour and texture tags; open quick view for the Base • Cream • Crunch layers.</p>
+<div class="info-strip"><div><b>Lead time</b>Order 2 days ahead</div><div><b>Delivery</b>Setia Alam, Sunway &amp; nearby</div><div><b>Dietary</b>Allergens on every product</div><div><b>Not sure?</b>Help Me Pick →</div></div>
+</div></div></section>
+
+<section class="wf-section-alt" id="menu-groups" data-note="Required filtering: vibe chips + group-size select narrow the occasion groups. Empty groups hide automatically."><div class="wrap">
+<div class="filterbar">
+<div class="chips"><button class="chip on" data-vibe="all">All</button><button class="chip" data-vibe="picks">Monthly Picks</button><button class="chip" data-vibe="crunchy">Crunchy</button><button class="chip" data-vibe="creamy">Creamy</button><button class="chip" data-vibe="tangy">Tangy</button><button class="chip" data-vibe="roasted">Roasted</button><button class="chip" data-vibe="boxes">Tasting boxes</button></div>
+<div class="serves-wrap"><label for="serves">Serves</label><select class="input" id="serves" data-serves style="width:auto;height:36px"><option value="all">Any size</option><option value="1-2">1–2</option><option value="4-8">4–8</option><option value="10+">10+</option></select></div>
+</div>
+
+<div class="occasion-group" id="monthly-picks">
+<div class="group-head"><div><span class="group-tag">NEW THIS MONTH</span><h2>Monthly Picks</h2><p class="muted">A short run of new flavours. A canapé sample appears in selected months only.</p></div><a class="btn ghost sm" href="#just-because">Just because →</a></div>
+<div class="grid g2">
+<article class="p-card" data-vibes="picks roasted crunchy" data-serves="4-8" data-qv-name="Hojicha Crunch Roulade" data-qv-price="68" data-qv-desc="Roasted tea sponge rolled with light milk cream and a toasted rice crunch. Slices clean for sharing." data-qv-layers="Hojicha sponge • Milk cream • Toasted rice" data-qv-tags="roasted,crunchy,not too sweet" data-qv-badge="Monthly Pick" data-qv-img="roulade cross-section">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Hojicha Crunch Roulade"><span class="wf-img"><span>[IMG] cross-section photo</span></span><span class="badge">Monthly Pick</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Hojicha Crunch Roulade</button><p class="p-desc small muted">Roasted tea sponge, light cream, toasted rice crunch.</p><p class="p-layers">Hojicha sponge • Milk cream • Rice crisp</p><div class="tags"><span class="tag">roasted</span><span class="tag">crunchy</span></div>
+<div class="p-foot"><span class="p-price">RM 68</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Hojicha Crunch Roulade" data-price="68">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="picks boxes" data-serves="1-2" data-qv-name="Canapé Sampler (4)" data-qv-price="28" data-qv-desc="A small taste of our dessert-table range, boxed for one or two." data-qv-layers="Mini choux • Mini tart • Roulade slice" data-qv-tags="mini,new,one-off" data-qv-badge="Monthly Pick" data-qv-img="sampler box">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Canapé Sampler"><span class="wf-img"><span>[IMG] sampler box photo</span></span><span class="badge">Monthly Pick</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Canapé Sampler (4)</button><p class="p-desc small muted">Small taste of our dessert-table range.</p><p class="p-layers">Mini choux • Tart • Roulade • Crumble</p><div class="tags"><span class="tag">mini</span><span class="tag">new</span></div>
+<div class="p-foot"><span class="p-price">RM 28</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Canapé Sampler (4)" data-price="28">Add</button></div></div></div></article>
+</div></div>
+
+<div class="occasion-group" id="just-because">
+<div class="group-head"><div><span class="group-tag">SERVES 1–2</span><h2>Just because</h2><p class="muted">Tasting boxes and small formats, so no one waits for a birthday.</p></div><button class="btn ghost sm" data-open-quiz>Help Me Pick</button></div>
+<div class="grid g3">
+<article class="p-card" data-vibes="boxes" data-serves="1-2" data-qv-name="Tasting Box (6)" data-qv-price="38" data-qv-desc="Six small pieces from the current menu. A low-commitment way to try a few." data-qv-layers="Rotating mix • Six pieces" data-qv-tags="try-me,for 1–2" data-qv-badge="Just because" data-qv-img="tasting box open">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Tasting Box"><span class="wf-img"><span>[IMG] tasting box</span></span><span class="badge">Just because</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Tasting Box (6)</button><p class="p-desc small muted">Six small pieces for “just because”.</p><p class="p-layers">Rotating mix • Six pieces</p><div class="tags"><span class="tag">try-me</span><span class="tag">for 1–2</span></div>
+<div class="p-foot"><span class="p-price">RM 38</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Tasting Box (6)" data-price="38">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="creamy" data-serves="1-2" data-qv-name="Pandan Gula Melaka Slice" data-qv-price="18" data-qv-desc="Silky pandan cream layered with smoky palm sugar on a soft sponge." data-qv-layers="Sponge • Pandan cream • Gula melaka" data-qv-tags="creamy,local" data-qv-img="slice close-up">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Pandan slice"><span class="wf-img"><span>[IMG] slice close-up</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Pandan Gula Melaka Slice</button><p class="p-desc small muted">Silky pandan, smoky palm sugar.</p><p class="p-layers">Sponge • Pandan cream • Gula melaka</p><div class="tags"><span class="tag">creamy</span></div>
+<div class="p-foot"><span class="p-price">RM 18</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Pandan Gula Melaka Slice" data-price="18">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="boxes" data-serves="1-2" data-qv-name="Petit Four Gift Box (9)" data-qv-price="58" data-qv-desc="Nine small pieces in a gift-ready box. Good for clients, hosts and thank-yous." data-qv-layers="Nine pieces • Gift box" data-qv-tags="gift,try-me" data-qv-badge="Gift" data-qv-img="gift box open">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Petit Four Gift Box"><span class="wf-img"><span>[IMG] gift box</span></span><span class="badge">Gift</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Petit Four Gift Box (9)</button><p class="p-desc small muted">Nine pieces, boxed to give.</p><p class="p-layers">Nine pieces • Gift box</p><div class="tags"><span class="tag">gift</span><span class="tag">try-me</span></div>
+<div class="p-foot"><span class="p-price">RM 58</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Petit Four Gift Box (9)" data-price="58">Add</button></div></div></div></article>
+</div></div>
+
+<div class="occasion-group" id="birthdays">
+<div class="group-head"><div><span class="group-tag">SERVES 4–10</span><h2>Birthdays &amp; celebrations</h2><p class="muted">Centerpiece desserts that slice clean and share easily.</p></div><button class="btn ghost sm" data-open-quiz>Help Me Pick</button></div>
+<div class="grid g3">
+<article class="p-card" data-vibes="roasted crunchy" data-serves="4-8" data-qv-name="Hojicha Crunch Roulade" data-qv-price="68" data-qv-desc="Roasted tea sponge rolled with light milk cream and a toasted rice crunch. Slices clean for sharing." data-qv-layers="Hojicha sponge • Milk cream • Toasted rice" data-qv-tags="roasted,crunchy" data-qv-img="roulade cross-section">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Hojicha Crunch Roulade"><span class="wf-img"><span>[IMG] cross-section photo</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Hojicha Crunch Roulade</button><p class="p-desc small muted">Roasted tea sponge, light cream, toasted rice crunch.</p><p class="p-layers">Hojicha sponge • Milk cream • Rice crisp</p><div class="tags"><span class="tag">roasted</span><span class="tag">crunchy</span></div>
+<div class="p-foot"><span class="p-price">RM 68</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Hojicha Crunch Roulade" data-price="68">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="tangy" data-serves="4-8" data-qv-name="Pistachio Raspberry Tart" data-qv-price="62" data-qv-desc="Sharp raspberry over pistachio cream in a crisp sablé shell." data-qv-layers="Sablé • Pistachio cream • Raspberry" data-qv-tags="tangy,nutty" data-qv-img="tart cross-section">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Pistachio Raspberry Tart"><span class="wf-img"><span>[IMG] tart cross-section</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Pistachio Raspberry Tart</button><p class="p-desc small muted">Sharp raspberry over pistachio cream.</p><p class="p-layers">Sablé • Pistachio cream • Raspberry</p><div class="tags"><span class="tag">tangy</span><span class="tag">nutty</span></div>
+<div class="p-foot"><span class="p-price">RM 62</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Pistachio Raspberry Tart" data-price="62">Add</button></div></div></div></article>
+<article class="p-card sold" data-vibes="creamy" data-serves="4-8" data-qv-name="Burnt Basque Cheesecake" data-qv-price="72" data-qv-desc="Caramelised top, molten centre. Currently sold out while we bake the next batch." data-qv-layers="Biscuit • Cheese custard • Burnt top" data-qv-tags="creamy" data-qv-badge="Sold out" data-qv-sold="1" data-qv-img="basque cheesecake">
+<button type="button" class="qv-btn card-media" aria-label="Quick view sold out Burnt Basque Cheesecake"><span class="wf-img"><span>[IMG] basque cheesecake</span></span><span class="badge dark">Sold out</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Burnt Basque Cheesecake</button><p class="p-desc small muted">Caramelised top, molten centre.</p><p class="p-layers">Biscuit • Cheese custard • Burnt top</p><div class="tags"><span class="tag">creamy</span></div>
+<div class="p-foot"><span class="p-price">RM 72</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm" disabled>Sold out</button></div></div></div></article>
+</div></div>
+
+<div class="occasion-group" id="office">
+<div class="group-head"><div><span class="group-tag">SERVES 10+</span><h2>Office &amp; corporate</h2><p class="muted">Bite-sized formats that pass around a meeting room without mess.</p></div><a class="btn ghost sm" href="corporate.html">Corporate page →</a></div>
+<div class="grid g2">
+<article class="p-card" data-vibes="tangy" data-serves="10+" data-qv-name="Yuzu Choux Tower" data-qv-price="85" data-qv-desc="Bright yuzu crémeux in craquelin choux, built as a shareable tower." data-qv-layers="Choux • Yuzu crémeux • Craquelin" data-qv-tags="tangy,bite-sized" data-qv-img="choux tower on office table">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Yuzu Choux Tower"><span class="wf-img"><span>[IMG] choux tower</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Yuzu Choux Tower</button><p class="p-desc small muted">Bright yuzu crémeux in craquelin choux.</p><p class="p-layers">Choux • Yuzu crémeux • Craquelin</p><div class="tags"><span class="tag">tangy</span><span class="tag">bite-sized</span></div>
+<div class="p-foot"><span class="p-price">RM 85</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Yuzu Choux Tower" data-price="85">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="roasted crunchy" data-serves="4-8" data-qv-name="Dark Choc Sea Salt Roulade" data-qv-price="70" data-qv-desc="Bitter chocolate sponge rolled with ganache and a salted praline crunch." data-qv-layers="Cocoa sponge • Ganache • Salted praline" data-qv-tags="roasted,crunchy" data-qv-img="chocolate roulade cross-section">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Dark Choc Sea Salt Roulade"><span class="wf-img"><span>[IMG] chocolate roulade</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Dark Choc Sea Salt Roulade</button><p class="p-desc small muted">Bitter chocolate, salted crunch.</p><p class="p-layers">Cocoa sponge • Ganache • Salted praline</p><div class="tags"><span class="tag">roasted</span><span class="tag">crunchy</span></div>
+<div class="p-foot"><span class="p-price">RM 70</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Dark Choc Sea Salt Roulade" data-price="70">Add</button></div></div></div></article>
+</div>
+<div class="feature-card"><div class="wf-img"><span>[IMG] office dessert table</span></div><div class="feature-body"><span class="group-tag">ENQUIRY ONLY</span><h3>Office dessert table</h3><p class="muted small">Canapés and larger tables for launches, client days and team celebrations. No prices online.</p><a class="btn primary" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20know%20more%20about%20a%20dessert%20table%20for%20our%20office." target="_blank" rel="noopener">Message us to find out more</a></div></div>
+</div>
+
+<div class="occasion-group" id="events">
+<div class="group-head"><div><span class="group-tag">EVENTS &amp; WEDDINGS</span><h2>Weddings &amp; events</h2><p class="muted">Dessert tables and tasting boxes for the bigger table.</p></div><a class="btn ghost sm" href="off-menu.html#tables">Dessert tables →</a></div>
+<div class="grid g2">
+<article class="p-card" data-vibes="boxes" data-serves="10+" data-qv-name="Celebration Tasting Box (12)" data-qv-price="88" data-qv-desc="Twelve small pieces chosen for a celebration table. A way to taste the range before a larger event order." data-qv-layers="Rotating mix • Twelve pieces" data-qv-tags="try-me,for 10+ " data-qv-badge="Event favourite" data-qv-img="celebration tasting box">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Celebration Tasting Box"><span class="wf-img"><span>[IMG] celebration box</span></span><span class="badge">Event favourite</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Celebration Tasting Box (12)</button><p class="p-desc small muted">Twelve pieces for a celebration table.</p><p class="p-layers">Rotating mix • Twelve pieces</p><div class="tags"><span class="tag">try-me</span><span class="tag">for 10+</span></div>
+<div class="p-foot"><span class="p-price">RM 88</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Celebration Tasting Box (12)" data-price="88">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="tangy" data-serves="10+" data-qv-name="Pistachio Raspberry Tart" data-qv-price="62" data-qv-desc="Sharp raspberry over pistachio cream in a crisp sablé shell. Also available as canapé-size tarts for events." data-qv-layers="Sablé • Pistachio cream • Raspberry" data-qv-tags="tangy,nutty" data-qv-img="tart cross-section">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Pistachio Raspberry Tart"><span class="wf-img"><span>[IMG] tart cross-section</span></span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Pistachio Raspberry Tart</button><p class="p-desc small muted">Sharp raspberry over pistachio cream.</p><p class="p-layers">Sablé • Pistachio cream • Raspberry</p><div class="tags"><span class="tag">tangy</span><span class="tag">nutty</span></div>
+<div class="p-foot"><span class="p-price">RM 62</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Pistachio Raspberry Tart" data-price="62">Add</button></div></div></div></article>
+</div>
+<div class="feature-card"><div class="wf-img"><span>[IMG] canapé dessert table</span></div><div class="feature-body"><span class="group-tag">ENQUIRY ONLY · NO PRICES</span><h3>Canapés as a dessert table</h3><p class="muted small">Mini choux, roulade slices, tarts and pineapple crumble, presented as a dessert table for events. Enquire only.</p><a class="btn primary" href="https://wa.me/60000000000?text=Hi%20Pin%21%20I%27d%20like%20to%20know%20more%20about%20dessert%20tables%20and%20canap%C3%A9s." target="_blank" rel="noopener">Message us to find out more</a></div></div>
+</div>
+
+<div class="occasion-group" id="gifting">
+<div class="group-head"><div><span class="group-tag">GIFTING</span><h2>Gifting</h2><p class="muted">Boxed desserts for hosts, clients and thank-yous.</p></div><a class="btn ghost sm" href="corporate.html#collaborations">Corporate gifting →</a></div>
+<div class="grid g2">
+<article class="p-card" data-vibes="boxes" data-serves="1-2" data-qv-name="Petit Four Gift Box (9)" data-qv-price="58" data-qv-desc="Nine small pieces in a gift-ready box. Good for clients, hosts and thank-yous." data-qv-layers="Nine pieces • Gift box" data-qv-tags="gift,try-me" data-qv-badge="Gift" data-qv-img="gift box open">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Petit Four Gift Box"><span class="wf-img"><span>[IMG] gift box photo</span></span><span class="badge">Gift</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Petit Four Gift Box (9)</button><p class="p-desc small muted">Nine pieces, boxed to give.</p><p class="p-layers">Nine pieces • Gift box</p><div class="tags"><span class="tag">gift</span><span class="tag">try-me</span></div>
+<div class="p-foot"><span class="p-price">RM 58</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Petit Four Gift Box (9)" data-price="58">Add</button></div></div></div></article>
+<article class="p-card" data-vibes="boxes" data-serves="1-2" data-qv-name="Tasting Box (6)" data-qv-price="38" data-qv-desc="Six small pieces from the current menu. A low-commitment way to try a few." data-qv-layers="Rotating mix • Six pieces" data-qv-tags="try-me,for 1–2" data-qv-badge="Just because" data-qv-img="tasting box open">
+<button type="button" class="qv-btn card-media" aria-label="Quick view Tasting Box"><span class="wf-img"><span>[IMG] tasting box</span></span><span class="badge">Just because</span></button>
+<div class="p-body"><button type="button" class="qv-btn p-name">Tasting Box (6)</button><p class="p-desc small muted">Six small pieces for “just because”.</p><p class="p-layers">Rotating mix • Six pieces</p><div class="tags"><span class="tag">try-me</span><span class="tag">for 1–2</span></div>
+<div class="p-foot"><span class="p-price">RM 38</span><div class="p-actions"><a class="tiny" href="product.html" data-detail>Details</a><button class="btn sm primary" data-add="Tasting Box (6)" data-price="38">Add</button></div></div></div></article>
+</div></div>
+
+<div id="menu-empty" class="empty" hidden><h3>No desserts match those filters</h3><p class="small muted">Try another vibe or group size.</p><button class="btn sm" data-filter-reset>Clear filters</button></div>
+<div class="banner" style="margin-top:var(--start)"><div><p class="eyebrow">CAN'T DECIDE?</p><h3 style="font-size:20px;margin-top:4px">Let the concierge match the table</h3><p class="muted" style="margin-top:6px">Occasion, group size, vibe. Three taps.</p></div><button class="btn primary" data-open-quiz>Help Me Pick</button></div></div></section>
+</main>
+
+<footer class="site-footer"><div class="wrap"><div class="foot-grid">
+<div class="stack" style="--head:12px"><span class="logo">PIN BY EVE</span><p class="small muted">Artisanal desserts by Evelyn &amp; Bryan. Setia Alam &amp; Sunway. Online only, no walk-in store.</p><a class="btn sm primary" href="menu.html">Start an order</a></div>
+<div><h4>Occasions</h4><ul><li><a href="#just-because">Just because</a></li><li><a href="#birthdays">Birthdays</a></li><li><a href="#office">Office &amp; corporate</a></li><li><a href="#events">Weddings &amp; events</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="off-menu.html">Custom orders</a></li><li><a href="off-menu.html#tables">Dessert tables</a></li><li><a href="corporate.html">Corporate</a></li></ul></div>
+<div><h4>Info</h4><ul><li><a href="about.html">Our Kitchen</a></li><li><a href="faq.html">FAQ &amp; Delivery</a></li><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+</div><div class="foot-base small muted"><span>© Pin by Eve</span><span>Order 2 days ahead · Delivery: Setia Alam, Sunway</span></div></div></footer>
+<script src="app.js"></script></body></html>
